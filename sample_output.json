@@ -1,0 +1,15 @@
+{
+  "extractedFields": {
+    "policy_number": "ABC12345",
+    "policyholder_name": "JOHN DOE",
+    "date_of_loss": "01/15/2024",
+    "location": "New York",
+    "description": "Rear-end collision with minor damage",
+    "estimated_damage": 12000,
+    "asset_type": "Automobile",
+    "claim_type": "vehicle"
+  },
+  "missingFields": [],
+  "recommendedRoute": "Fast-track",
+  "reasoning": "Estimated damage is below 25,000."
+}
